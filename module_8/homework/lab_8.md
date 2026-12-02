@@ -6,10 +6,10 @@
 **Weight:** 30% / 9 ≈ 3.33% of total course grade (all nine labs are weighted equally)
 **Submission:** Pull request from branch `lab_8` in your instructor-created private repository in the `me5475-uwyo` course organization (`me5475-uwyo/me5475-<your-github-username>`).
 
-> **Spans Thanksgiving and the final presentations.** Lab 7 is due Mon Nov 23; there is no class Wed–Fri Nov 25–27;
-> final-project presentations are Wed Dec 2 and Fri Dec 4. The compute is small (CPU jobs, no MOOSE: you reuse your
+> **Spans Thanksgiving.** Lab 7 is due Mon Nov 23; there is no class Wed–Fri Nov 25–27; the final-project presentations
+> follow on Wed Dec 9 and Fri Dec 11. The compute is small (CPU jobs, no MOOSE: you reuse your
 > Lab 6 data), so plan to finish the main tasks before the break. M8's lectures run alongside: graphs and the GCN
-> rule L34 (Fri Nov 20), message passing and MeshGraphNet L35 (Mon Nov 23), the GNN pipeline L36 (Mon Nov 30).
+> rule L34 (Fri Nov 20), message passing and MeshGraphNet L35 (Mon Nov 23), the GNN pipeline L36 (Wed Dec 2; moved from Mon Nov 30).
 
 ---
 
