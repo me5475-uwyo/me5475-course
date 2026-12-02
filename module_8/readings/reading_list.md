@@ -1,6 +1,6 @@
 # Module 8 — Reading List
 
-M8's lectures: L34 Fri Nov 20, L35 Mon Nov 23, L36 Mon Nov 30 (no class Wed–Fri Nov 25–27). L34 condenses lectures 8–9
+M8's lectures: L34 Fri Nov 20, L35 Mon Nov 23, L36 Wed Dec 2 (moved from Mon Nov 30; no class Wed–Fri Nov 25–27). L34 condenses lectures 8–9
 of Steve Sun's *Geometric Learning for Solid Mechanics* (2023); those slides are the instructor's source material and
 are not distributed.
 
@@ -38,7 +38,7 @@ The unified view, tutorial style.
 
 ---
 
-## Before Lecture 36 (Mon Nov 30; assigned in Lecture 35, Mon Nov 23)
+## Before Lecture 36 (Wed Dec 2; assigned in Lecture 35, Mon Nov 23)
 
 ### [Primary] Pfaff, Fortunato, Sanchez-Gonzalez & Battaglia, *Learning Mesh-Based Simulation with Graph Networks*, ICLR 2021.
 
