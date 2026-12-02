@@ -2,7 +2,7 @@
 
 **Course:** Machine Learning for Computational Solid Mechanics (UW, Fall 2026)
 **Instructor:** Prof. Xiang Zhang
-**Module length:** 3 lectures, Fri Nov 20 → Mon Nov 30 (no class Nov 25–27)
+**Module length:** 3 lectures, Fri Nov 20 → Wed Dec 2 (no class Nov 25–27; L36 moved from Mon Nov 30)
 **Status:** Audited Nov 15, 2026 `[fallback]` (pending Reviewer)
 
 ---
@@ -43,7 +43,7 @@ module_8/
 ├── lectures/
 │   ├── L34_graphs_in_mechanics.md                  (Fri Nov 20) why graphs, GCN essentials
 │   ├── L35_message_passing_meshgraphnets.md        (Mon Nov 23) MPNN, GIN, GAT, MeshGraphNets
-│   └── L36_gnn_surrogates_lab.md                   (Mon Nov 30) Lab 8 walkthrough
+│   └── L36_gnn_surrogates_lab.md                   (Wed Dec 2) Lab 8 walkthrough
 ├── examples/
 │   ├── microstructure_to_graph.py                   Lab 6 dataset -> one graph per cell (7 node, 4 edge features)
 │   ├── gnn_microstructure.py                         GIN / GATv2 for E_app, on Lab 6's split
