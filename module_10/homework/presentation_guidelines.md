@@ -1,6 +1,6 @@
 # Final Presentation Guidelines
 
-**For:** Lecture 40, two sessions: Wednesday December 2 and Friday December 4, 2026 (Week 14)
+**For:** Lecture 40, two sessions: Wednesday December 9 and Friday December 11, 2026 (Week 15; moved from December 2 and 4 on November 30)
 **Format:** 4-minute talk + 1–2 minutes Q&A per student
 **Grading:** 10 of the final project's 100 points (the final project is 40% of the course grade)
 
@@ -85,11 +85,11 @@ By the end of your 4 minutes, the audience should know:
 
 ## Logistics
 
-**Send your slides PDF to the instructor by 11:59 PM the night before your session**: Tuesday December 1 if you present Wednesday December 2, Thursday December 3 if you present Friday December 4. Subject line: `[ML4SM Final] <your name>`.
+**Email your slides (PDF or PowerPoint) to the instructor by Tuesday December 8, 11:59 PM MT**, so they can be preloaded. This applies to both sessions, whether you present Wednesday December 9 or Friday December 11. Slide clarity and readiness are assessed at the start of your assigned session. Subject line: `[ML4SM Final] <your name>`.
 
 All slides will be pre-loaded on the instructor's laptop. Switching between presenters' laptops wastes time we don't have.
 
-**Bring backups.** USB stick or cloud-storage link with your PDF in case the email version got corrupted.
+**Bring backups.** USB stick or cloud-storage link with your slides in case the email version got corrupted. If you send PowerPoint, check that fonts and videos are embedded, or bring a PDF as well.
 
 **Arrive 10 minutes early.** Each session starts at the regular class time (1:10 PM); the instructor will project the first set of slides at that moment. About half the class presents in each session, so the timing is tight: 4 minutes means 4 minutes.
 
@@ -97,7 +97,7 @@ All slides will be pre-loaded on the instructor's laptop. Switching between pres
 
 ## Order
 
-The session assignment (Wednesday December 2 or Friday December 4) and the speaking order will be posted on Canvas by **Monday November 23**, before Thanksgiving, so you know which slide deadline (Tuesday December 1 or Thursday December 3) applies to you.
+You speak in the order of the Canvas class list (by last name). **The first half of the list presents Wednesday December 9, the second half Friday December 11**, in the same order. The Tuesday email deadline applies to both groups.
 
 ---
 
@@ -124,13 +124,13 @@ You don't need rehearsed answers, but having thought about each helps.
 
 | Item | Points |
 |------|--------|
-| Slides clear, on time | 3 |
+| Clear slides, ready at the start of your assigned session | 3 |
 | Methodology explained | 2 |
 | Results presented with appropriate metric | 2 |
 | Limitations addressed honestly | 1 |
 | Q&A engagement (responsive, honest) | 2 |
 
-The other 90 points come from the code + report (graded separately).
+The other 90 points: novelty and challenge 10, and the code + report 80 (graded separately; the scale is in the Final Report description on Canvas).
 
 ---
 
